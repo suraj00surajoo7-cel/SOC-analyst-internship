@@ -1,0 +1,165 @@
+2026-03-13T00:43:46+05:30 hotel-web01 sshd[4655]: Failed password for invalid user ubuntu from 193.65.249.142 port 52293 ssh2
+2026-03-13T00:46:56+05:30 hotel-web01 sshd[25967]: Failed password for invalid user ubuntu from 103.112.41.117 port 62806 ssh2
+2026-03-13T00:46:59+05:30 hotel-web01 sshd[4486]: Failed password for invalid user test from 103.112.41.117 port 63271 ssh2
+2026-03-13T00:47:02+05:30 hotel-web01 sshd[20954]: Failed password for invalid user ubuntu from 103.112.41.117 port 63270 ssh2
+2026-03-13T01:00:47+05:30 hotel-web01 sshd[13608]: Accepted publickey for svc_backup from 10.10.1.20 port 34163 ssh2
+2026-03-13T01:00:47+05:30 hotel-web01 sshd[13504]: pam_unix(sshd:session): session opened for user svc_backup(uid=1002) by (uid=0)
+2026-03-13T01:06:47+05:30 hotel-web01 sshd[20526]: pam_unix(sshd:session): session closed for user svc_backup
+2026-03-13T02:05:46+05:30 hotel-web01 sshd[26094]: Failed password for invalid user root from 89.225.146.243 port 64911 ssh2
+2026-03-13T02:05:49+05:30 hotel-web01 sshd[22618]: Failed password for invalid user test from 89.225.146.243 port 38414 ssh2
+2026-03-13T02:21:01+05:30 hotel-web01 sshd[1235]: Failed password for invalid user oracle from 141.31.64.58 port 44432 ssh2
+2026-03-13T02:21:04+05:30 hotel-web01 sshd[8501]: Failed password for invalid user root from 141.31.64.58 port 33858 ssh2
+2026-03-13T02:21:07+05:30 hotel-web01 sshd[29168]: Failed password for invalid user root from 141.31.64.58 port 32058 ssh2
+2026-03-13T05:34:49+05:30 hotel-web01 sshd[17010]: Failed password for invalid user admin from 89.40.96.196 port 51243 ssh2
+2026-03-13T05:34:52+05:30 hotel-web01 sshd[12894]: Failed password for invalid user admin from 89.40.96.196 port 37331 ssh2
+2026-03-13T05:34:55+05:30 hotel-web01 sshd[2898]: Failed password for invalid user ubuntu from 89.40.96.196 port 45692 ssh2
+2026-03-13T08:33:55+05:30 hotel-web01 sshd[18671]: Failed password for invalid user user from 141.243.141.43 port 43880 ssh2
+2026-03-13T08:33:58+05:30 hotel-web01 sshd[14074]: Failed password for invalid user oracle from 141.243.141.43 port 50428 ssh2
+2026-03-13T08:34:01+05:30 hotel-web01 sshd[17959]: Failed password for invalid user pi from 141.243.141.43 port 58711 ssh2
+2026-03-13T10:07:47+05:30 hotel-web01 sshd[25478]: Accepted publickey for sysadmin_karthik from 10.10.2.6 port 47219 ssh2
+2026-03-13T10:07:47+05:30 hotel-web01 sshd[20155]: pam_unix(sshd:session): session opened for user sysadmin_karthik(uid=1001) by (uid=0)
+2026-03-13T10:12:47+05:30 hotel-web01 sudo[8186]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-03-13T10:12:47+05:30 hotel-web01 sudo[5532]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-13T10:12:50+05:30 hotel-web01 sudo[17696]: pam_unix(sudo:session): session closed for user root
+2026-03-13T10:24:47+05:30 hotel-web01 sudo[25765]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/apt update
+2026-03-13T10:24:47+05:30 hotel-web01 sudo[2543]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-13T10:24:47+05:30 hotel-web01 sudo[21560]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/apt upgrade -y
+2026-03-13T10:24:47+05:30 hotel-web01 sudo[6242]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-13T10:24:50+05:30 hotel-web01 sudo[29216]: pam_unix(sudo:session): session closed for user root
+2026-03-13T10:24:50+05:30 hotel-web01 sudo[26954]: pam_unix(sudo:session): session closed for user root
+2026-03-13T11:17:47+05:30 hotel-web01 sshd[23298]: pam_unix(sshd:session): session closed for user sysadmin_karthik
+2026-03-14T01:00:23+05:30 hotel-web01 sshd[2986]: Accepted publickey for svc_backup from 10.10.1.20 port 36449 ssh2
+2026-03-14T01:00:23+05:30 hotel-web01 sshd[14193]: pam_unix(sshd:session): session opened for user svc_backup(uid=1002) by (uid=0)
+2026-03-14T01:06:23+05:30 hotel-web01 sshd[24862]: pam_unix(sshd:session): session closed for user svc_backup
+2026-03-14T01:58:00+05:30 hotel-web01 sshd[22863]: Failed password for invalid user admin from 185.220.101.47 port 45043 ssh2
+2026-03-14T01:58:05+05:30 hotel-web01 sshd[2541]: Failed password for invalid user root from 185.220.101.47 port 47896 ssh2
+2026-03-14T01:58:08+05:30 hotel-web01 sshd[29469]: Failed password for invalid user test from 185.220.101.47 port 45422 ssh2
+2026-03-14T01:58:12+05:30 hotel-web01 sshd[18840]: Failed password for invalid user ubuntu from 185.220.101.47 port 46225 ssh2
+2026-03-14T01:58:16+05:30 hotel-web01 sshd[13944]: Failed password for invalid user reception from 185.220.101.47 port 37949 ssh2
+2026-03-14T01:58:20+05:30 hotel-web01 sshd[16365]: Failed password for invalid user manager from 185.220.101.47 port 47554 ssh2
+2026-03-14T01:58:25+05:30 hotel-web01 sshd[27361]: Failed password for invalid user oracle from 185.220.101.47 port 34464 ssh2
+2026-03-14T01:58:28+05:30 hotel-web01 sshd[17186]: Failed password for invalid user postgres from 185.220.101.47 port 43335 ssh2
+2026-03-14T01:58:33+05:30 hotel-web01 sshd[21697]: Failed password for invalid user guest from 185.220.101.47 port 46233 ssh2
+2026-03-14T01:58:36+05:30 hotel-web01 sshd[26424]: Failed password for invalid user hotel from 185.220.101.47 port 35967 ssh2
+2026-03-14T01:58:40+05:30 hotel-web01 sshd[27207]: Failed password for invalid user support from 185.220.101.47 port 40482 ssh2
+2026-03-14T01:58:44+05:30 hotel-web01 sshd[13633]: Failed password for invalid user ftpuser from 185.220.101.47 port 35031 ssh2
+2026-03-14T01:58:48+05:30 hotel-web01 sshd[17422]: Failed password for invalid user admin from 185.220.101.47 port 36278 ssh2
+2026-03-14T01:58:53+05:30 hotel-web01 sshd[2018]: Failed password for invalid user root from 185.220.101.47 port 41821 ssh2
+2026-03-14T01:58:56+05:30 hotel-web01 sshd[8879]: Failed password for invalid user test from 185.220.101.47 port 40045 ssh2
+2026-03-14T01:59:00+05:30 hotel-web01 sshd[5977]: Failed password for invalid user ubuntu from 185.220.101.47 port 53842 ssh2
+2026-03-14T01:59:04+05:30 hotel-web01 sshd[7384]: Failed password for invalid user reception from 185.220.101.47 port 34796 ssh2
+2026-03-14T01:59:08+05:30 hotel-web01 sshd[21878]: Failed password for invalid user manager from 185.220.101.47 port 55885 ssh2
+2026-03-14T01:59:12+05:30 hotel-web01 sshd[10538]: Failed password for invalid user oracle from 185.220.101.47 port 34362 ssh2
+2026-03-14T01:59:16+05:30 hotel-web01 sshd[3606]: Failed password for invalid user postgres from 185.220.101.47 port 41628 ssh2
+2026-03-14T01:59:20+05:30 hotel-web01 sshd[2490]: Failed password for invalid user guest from 185.220.101.47 port 61787 ssh2
+2026-03-14T01:59:24+05:30 hotel-web01 sshd[5004]: Failed password for invalid user hotel from 185.220.101.47 port 46017 ssh2
+2026-03-14T01:59:29+05:30 hotel-web01 sshd[7137]: Failed password for invalid user support from 185.220.101.47 port 61713 ssh2
+2026-03-14T01:59:32+05:30 hotel-web01 sshd[6994]: Failed password for invalid user ftpuser from 185.220.101.47 port 37366 ssh2
+2026-03-14T01:59:37+05:30 hotel-web01 sshd[28792]: Failed password for invalid user admin from 185.220.101.47 port 31190 ssh2
+2026-03-14T01:59:40+05:30 hotel-web01 sshd[22728]: Failed password for invalid user root from 185.220.101.47 port 36401 ssh2
+2026-03-14T01:59:45+05:30 hotel-web01 sshd[21827]: Failed password for invalid user test from 185.220.101.47 port 61847 ssh2
+2026-03-14T01:59:49+05:30 hotel-web01 sshd[19851]: Failed password for invalid user ubuntu from 185.220.101.47 port 56139 ssh2
+2026-03-14T01:59:52+05:30 hotel-web01 sshd[23909]: Failed password for invalid user reception from 185.220.101.47 port 30511 ssh2
+2026-03-14T01:59:56+05:30 hotel-web01 sshd[22500]: Failed password for invalid user manager from 185.220.101.47 port 36894 ssh2
+2026-03-14T02:00:00+05:30 hotel-web01 sshd[13327]: Failed password for invalid user oracle from 185.220.101.47 port 60337 ssh2
+2026-03-14T02:00:05+05:30 hotel-web01 sshd[27896]: Failed password for invalid user postgres from 185.220.101.47 port 43930 ssh2
+2026-03-14T02:00:08+05:30 hotel-web01 sshd[28850]: Failed password for invalid user guest from 185.220.101.47 port 49269 ssh2
+2026-03-14T02:00:13+05:30 hotel-web01 sshd[8813]: Failed password for invalid user hotel from 185.220.101.47 port 64707 ssh2
+2026-03-14T02:00:17+05:30 hotel-web01 sshd[26695]: Failed password for invalid user support from 185.220.101.47 port 44333 ssh2
+2026-03-14T02:00:21+05:30 hotel-web01 sshd[13213]: Failed password for invalid user ftpuser from 185.220.101.47 port 37453 ssh2
+2026-03-14T02:00:24+05:30 hotel-web01 sshd[10328]: Failed password for invalid user admin from 185.220.101.47 port 50487 ssh2
+2026-03-14T02:00:29+05:30 hotel-web01 sshd[15265]: Failed password for invalid user root from 185.220.101.47 port 49952 ssh2
+2026-03-14T02:00:32+05:30 hotel-web01 sshd[16243]: Failed password for invalid user test from 185.220.101.47 port 37442 ssh2
+2026-03-14T02:00:36+05:30 hotel-web01 sshd[1353]: Failed password for invalid user ubuntu from 185.220.101.47 port 59635 ssh2
+2026-03-14T02:00:40+05:30 hotel-web01 sshd[5608]: Failed password for invalid user reception from 185.220.101.47 port 61629 ssh2
+2026-03-14T02:00:44+05:30 hotel-web01 sshd[28648]: Failed password for invalid user manager from 185.220.101.47 port 32174 ssh2
+2026-03-14T02:00:49+05:30 hotel-web01 sshd[2526]: Failed password for invalid user oracle from 185.220.101.47 port 33488 ssh2
+2026-03-14T02:00:52+05:30 hotel-web01 sshd[1316]: Failed password for invalid user postgres from 185.220.101.47 port 64057 ssh2
+2026-03-14T02:00:56+05:30 hotel-web01 sshd[21548]: Failed password for invalid user guest from 185.220.101.47 port 48548 ssh2
+2026-03-14T02:01:00+05:30 hotel-web01 sshd[28439]: Failed password for invalid user hotel from 185.220.101.47 port 41712 ssh2
+2026-03-14T02:01:04+05:30 hotel-web01 sshd[4711]: Failed password for invalid user support from 185.220.101.47 port 40992 ssh2
+2026-03-14T02:01:09+05:30 hotel-web01 sshd[1819]: Failed password for invalid user ftpuser from 185.220.101.47 port 30826 ssh2
+2026-03-14T02:01:13+05:30 hotel-web01 sshd[6831]: Failed password for invalid user admin from 185.220.101.47 port 44070 ssh2
+2026-03-14T02:01:17+05:30 hotel-web01 sshd[18903]: Failed password for invalid user root from 185.220.101.47 port 34985 ssh2
+2026-03-14T02:01:20+05:30 hotel-web01 sshd[23388]: Failed password for invalid user test from 185.220.101.47 port 39098 ssh2
+2026-03-14T02:01:25+05:30 hotel-web01 sshd[24311]: Failed password for invalid user ubuntu from 185.220.101.47 port 42248 ssh2
+2026-03-14T02:01:29+05:30 hotel-web01 sshd[6248]: Failed password for invalid user reception from 185.220.101.47 port 55190 ssh2
+2026-03-14T02:01:33+05:30 hotel-web01 sshd[22480]: Failed password for invalid user manager from 185.220.101.47 port 39670 ssh2
+2026-03-14T02:01:36+05:30 hotel-web01 sshd[3892]: Failed password for invalid user oracle from 185.220.101.47 port 40749 ssh2
+2026-03-14T02:01:40+05:30 hotel-web01 sshd[4235]: Failed password for invalid user postgres from 185.220.101.47 port 37320 ssh2
+2026-03-14T02:01:45+05:30 hotel-web01 sshd[19481]: Failed password for invalid user guest from 185.220.101.47 port 60626 ssh2
+2026-03-14T02:01:49+05:30 hotel-web01 sshd[6427]: Failed password for invalid user hotel from 185.220.101.47 port 49014 ssh2
+2026-03-14T02:01:52+05:30 hotel-web01 sshd[13657]: Failed password for invalid user support from 185.220.101.47 port 40975 ssh2
+2026-03-14T02:01:57+05:30 hotel-web01 sshd[4326]: Failed password for invalid user ftpuser from 185.220.101.47 port 31741 ssh2
+2026-03-14T02:02:00+05:30 hotel-web01 sshd[15612]: Failed password for svc_backup from 185.220.101.47 port 56272 ssh2
+2026-03-14T02:02:04+05:30 hotel-web01 sshd[27319]: Failed password for svc_backup from 185.220.101.47 port 37401 ssh2
+2026-03-14T02:02:09+05:30 hotel-web01 sshd[27039]: Failed password for svc_backup from 185.220.101.47 port 60689 ssh2
+2026-03-14T02:02:13+05:30 hotel-web01 sshd[20588]: Failed password for svc_backup from 185.220.101.47 port 38893 ssh2
+2026-03-14T02:02:16+05:30 hotel-web01 sshd[11481]: Failed password for svc_backup from 185.220.101.47 port 41764 ssh2
+2026-03-14T02:02:20+05:30 hotel-web01 sshd[7186]: Failed password for svc_backup from 185.220.101.47 port 51829 ssh2
+2026-03-14T02:02:25+05:30 hotel-web01 sshd[25707]: Failed password for svc_backup from 185.220.101.47 port 46815 ssh2
+2026-03-14T02:02:28+05:30 hotel-web01 sshd[15497]: Failed password for svc_backup from 185.220.101.47 port 58331 ssh2
+2026-03-14T02:02:32+05:30 hotel-web01 sshd[6591]: Failed password for svc_backup from 185.220.101.47 port 31031 ssh2
+2026-03-14T02:02:36+05:30 hotel-web01 sshd[21145]: Failed password for svc_backup from 185.220.101.47 port 32673 ssh2
+2026-03-14T02:02:41+05:30 hotel-web01 sshd[16837]: Failed password for svc_backup from 185.220.101.47 port 35483 ssh2
+2026-03-14T02:02:45+05:30 hotel-web01 sshd[21994]: Failed password for svc_backup from 185.220.101.47 port 43678 ssh2
+2026-03-14T02:03:12+05:30 hotel-web01 sshd[10270]: Accepted password for svc_backup from 185.220.101.47 port 31517 ssh2
+2026-03-14T02:03:12+05:30 hotel-web01 sshd[23076]: pam_unix(sshd:session): session opened for user svc_backup(uid=1002) by (uid=0)
+2026-03-14T02:05:21+05:30 hotel-web01 sudo[1390]: svc_backup : TTY=pts/0 ; PWD=/home/svc_backup ; USER=root ; COMMAND=/usr/bin/tar -cf /dev/null /dev/null --checkpoint=1 --checkpoint-action=exec=/bin/bash
+2026-03-14T02:05:21+05:30 hotel-web01 sudo[12829]: pam_unix(sudo:session): session opened for user root(uid=0) by svc_backup(uid=1002)
+2026-03-14T03:06:30+05:30 hotel-web01 sudo[26950]: svc_backup : TTY=pts/0 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/truncate -s 0 /var/log/auth.log
+2026-03-14T03:06:30+05:30 hotel-web01 sudo[7467]: pam_unix(sudo:session): session opened for user root(uid=0) by svc_backup(uid=1002)
+2026-03-14T03:12:47+05:30 hotel-web01 sshd[3542]: pam_unix(sshd:session): session closed for user svc_backup
+2026-03-14T10:03:10+05:30 hotel-web01 sshd[27087]: Failed password for sysadmin_karthik from 10.10.2.6 port 51022 ssh2
+2026-03-14T10:10:04+05:30 hotel-web01 sshd[8798]: Accepted publickey for sysadmin_karthik from 10.10.2.6 port 63695 ssh2
+2026-03-14T10:10:04+05:30 hotel-web01 sshd[10125]: pam_unix(sshd:session): session opened for user sysadmin_karthik(uid=1001) by (uid=0)
+2026-03-14T10:15:04+05:30 hotel-web01 sudo[18669]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/apt upgrade -y
+2026-03-14T10:15:04+05:30 hotel-web01 sudo[5335]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-14T10:15:07+05:30 hotel-web01 sudo[24702]: pam_unix(sudo:session): session closed for user root
+2026-03-14T10:27:04+05:30 hotel-web01 sudo[26710]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/apt upgrade -y
+2026-03-14T10:27:04+05:30 hotel-web01 sudo[16498]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-14T10:27:07+05:30 hotel-web01 sudo[27460]: pam_unix(sudo:session): session closed for user root
+2026-03-14T10:37:04+05:30 hotel-web01 sudo[4090]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/apt upgrade -y
+2026-03-14T10:37:04+05:30 hotel-web01 sudo[4176]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-14T10:37:07+05:30 hotel-web01 sudo[22593]: pam_unix(sudo:session): session closed for user root
+2026-03-14T10:48:04+05:30 hotel-web01 sudo[14879]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-03-14T10:48:04+05:30 hotel-web01 sudo[14470]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-14T10:48:07+05:30 hotel-web01 sudo[16303]: pam_unix(sudo:session): session closed for user root
+2026-03-14T11:20:04+05:30 hotel-web01 sshd[29306]: pam_unix(sshd:session): session closed for user sysadmin_karthik
+2026-03-14T12:57:03+05:30 hotel-web01 sshd[13793]: Failed password for invalid user user from 141.124.55.222 port 30141 ssh2
+2026-03-14T14:18:27+05:30 hotel-web01 sshd[7222]: Failed password for invalid user guest from 103.238.201.201 port 40144 ssh2
+2026-03-14T14:18:30+05:30 hotel-web01 sshd[2916]: Failed password for invalid user ubuntu from 103.238.201.201 port 44267 ssh2
+2026-03-14T14:18:33+05:30 hotel-web01 sshd[2873]: Failed password for invalid user admin from 103.238.201.201 port 50552 ssh2
+2026-03-14T16:10:03+05:30 hotel-web01 sshd[3245]: Failed password for invalid user root from 45.150.123.129 port 42178 ssh2
+2026-03-14T16:10:06+05:30 hotel-web01 sshd[14230]: Failed password for invalid user root from 45.150.123.129 port 45414 ssh2
+2026-03-14T16:10:09+05:30 hotel-web01 sshd[19970]: Failed password for invalid user root from 45.150.123.129 port 46135 ssh2
+2026-03-14T17:28:08+05:30 hotel-web01 sshd[16159]: Failed password for invalid user test from 45.64.50.49 port 48254 ssh2
+2026-03-14T17:28:11+05:30 hotel-web01 sshd[15520]: Failed password for invalid user oracle from 45.64.50.49 port 34940 ssh2
+2026-03-14T17:53:00+05:30 hotel-web01 sshd[14317]: Failed password for invalid user oracle from 193.26.13.167 port 40899 ssh2
+2026-03-15T01:00:54+05:30 hotel-web01 sshd[17576]: Accepted publickey for svc_backup from 10.10.1.20 port 43969 ssh2
+2026-03-15T01:00:54+05:30 hotel-web01 sshd[9690]: pam_unix(sshd:session): session opened for user svc_backup(uid=1002) by (uid=0)
+2026-03-15T01:06:54+05:30 hotel-web01 sshd[5340]: pam_unix(sshd:session): session closed for user svc_backup
+2026-03-15T04:40:16+05:30 hotel-web01 sshd[19379]: Failed password for invalid user guest from 103.12.1.86 port 58028 ssh2
+2026-03-15T08:18:38+05:30 hotel-web01 sshd[23527]: Failed password for invalid user pi from 45.191.142.40 port 43342 ssh2
+2026-03-15T09:10:28+05:30 hotel-web01 sshd[1256]: Failed password for invalid user ubuntu from 45.226.63.95 port 64664 ssh2
+2026-03-15T09:10:31+05:30 hotel-web01 sshd[29774]: Failed password for invalid user ubuntu from 45.226.63.95 port 36788 ssh2
+2026-03-15T09:10:34+05:30 hotel-web01 sshd[4782]: Failed password for invalid user test from 45.226.63.95 port 47332 ssh2
+2026-03-15T10:01:39+05:30 hotel-web01 sshd[14737]: Accepted publickey for sysadmin_karthik from 10.10.2.6 port 35372 ssh2
+2026-03-15T10:01:39+05:30 hotel-web01 sshd[22540]: pam_unix(sshd:session): session opened for user sysadmin_karthik(uid=1001) by (uid=0)
+2026-03-15T10:06:39+05:30 hotel-web01 sudo[7693]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-03-15T10:06:39+05:30 hotel-web01 sudo[22945]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-15T10:06:42+05:30 hotel-web01 sudo[24468]: pam_unix(sudo:session): session closed for user root
+2026-03-15T10:16:39+05:30 hotel-web01 sudo[9703]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/apt upgrade -y
+2026-03-15T10:16:39+05:30 hotel-web01 sudo[13969]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-15T10:16:42+05:30 hotel-web01 sudo[5288]: pam_unix(sudo:session): session closed for user root
+2026-03-15T10:21:39+05:30 hotel-web01 sudo[21354]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/nginx/error.log
+2026-03-15T10:21:39+05:30 hotel-web01 sudo[19448]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-15T10:21:42+05:30 hotel-web01 sudo[4276]: pam_unix(sudo:session): session closed for user root
+2026-03-15T10:24:39+05:30 hotel-web01 sudo[11360]: sysadmin_karthik : TTY=pts/0 ; PWD=/home/sysadmin_karthik ; USER=root ; COMMAND=/usr/bin/tail -n 50 /var/log/nginx/error.log
+2026-03-15T10:24:39+05:30 hotel-web01 sudo[25637]: pam_unix(sudo:session): session opened for user root(uid=0) by sysadmin_karthik(uid=1001)
+2026-03-15T10:24:42+05:30 hotel-web01 sudo[3377]: pam_unix(sudo:session): session closed for user root
+2026-03-15T11:11:39+05:30 hotel-web01 sshd[3400]: pam_unix(sshd:session): session closed for user sysadmin_karthik
+2026-03-15T15:16:57+05:30 hotel-web01 sshd[28176]: Failed password for invalid user root from 218.219.68.130 port 57759 ssh2
+2026-03-15T22:57:09+05:30 hotel-web01 sshd[20087]: Failed password for invalid user admin from 45.29.20.242 port 54196 ssh2
+2026-03-15T22:57:12+05:30 hotel-web01 sshd[5176]: Failed password for invalid user test from 45.29.20.242 port 58166 ssh2
+2026-03-15T22:57:15+05:30 hotel-web01 sshd[12948]: Failed password for invalid user admin from 45.29.20.242 port 50202 ssh2
